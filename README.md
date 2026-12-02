@@ -31,6 +31,15 @@
 
 ---
 
+## 下载
+
+- **最新版安装包** → [Releases](https://github.com/mitsuki0618/100bcards-autoopen/releases/latest)
+  - `100bcards-autoopen-v1.1.1.zip` —— 解压后「加载已解压的扩展程序」（Chrome / Edge 都行）
+  - `100bcards-autoopen-v1.1.1.crx` —— 仅 Chromium 系旧版本或企业策略用；Chrome 137+ 装不了，别拖
+- 直接看源码：`git clone https://github.com/mitsuki0618/100bcards-autoopen.git`
+
+---
+
 ## 安装
 
 > **别用 CRX。** Chrome 137 之后删掉了 `--load-extension`，商店外的 `.crx` 拖进去只会得到一张
