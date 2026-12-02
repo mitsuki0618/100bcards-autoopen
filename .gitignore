@@ -1,0 +1,6 @@
+# 打包产物 / 私钥不入库
+*.crx
+*.pem
+*.zip
+.DS_Store
+Thumbs.db

@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "100bcards 一键开卡包",
+  "version": "1.1.1",
+  "description": "在 100bcards.com 上一键连续开卡包：自动撕包、自动翻牌推进、升级宝箱自动领取、包空自动去市场领免费包，可挂机循环。",
+  "permissions": ["storage"],
+  "host_permissions": ["https://100bcards.com/*", "https://*.100bcards.com/*"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_title": "一键开卡包（点击开关）",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://100bcards.com/*", "https://*.100bcards.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ]
+}
+
